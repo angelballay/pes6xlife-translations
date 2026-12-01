@@ -24,6 +24,13 @@
   "licenses": [
     { "scope": { "es": "Traducciones y herramientas", "en": "Translations and tools" }, "name": "MIT" }
   ],
+  "videos": [
+    {
+      "youtubeId": "5sOMAvwX_bA",
+      "title": { "es": "PES 6 en siete idiomas nuevos, en 30 segundos", "en": "PES 6 in seven new languages, in 30 seconds" },
+      "duration": "0:31"
+    }
+  ],
   "github": { "repo": "angelballay/pes6xlife-translations" },
   "requirements": [
     { "label": { "es": "Juego", "en": "Game" }, "value": "PES 6 PC" },
